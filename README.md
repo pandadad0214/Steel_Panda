@@ -12,6 +12,8 @@
 
 ---
 
+> **What it is not:** not a CI/CD cloud service or container orchestrator — it is a local, zero-network Bash runner that executes every shell script in a folder and logs exit codes. **Quickstart:** `bash steel.sh <folder>` (see below). **Pricing:** 100% free (MIT, no signup).
+
 # Steel Panda
 
 Steel Panda runs every shell script in a folder, logs each exit code and exits non-zero if any task failed, all on your own machine. It is a single Bash file for Linux, macOS and Termux (Bash 3.2+) that opens no network connections.
